@@ -1,3 +1,9 @@
+## Links
+
+- [YouTube Video](https://youtu.be/8qciEnDt-n8)
+- [Source Code](https://github.com/zigurous/unity-donkey-kong-tutorial)
+- [Discord](https://discord.gg/DdYyWVb)
+
 ## FAQs
 
 - [The "grounded" boolean is not getting set to true](#the-grounded-boolean-is-not-getting-set-to-true)
