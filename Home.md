@@ -6,8 +6,15 @@
 
 ## FAQs
 
+- [Is the source project free to use anywhere?](#is-the-source-project-free-to-use-anywhere)
 - [The "grounded" boolean is not getting set to true](#the-grounded-boolean-is-not-getting-set-to-true)
 - [The rotation arrow is not changing direction](#the-rotation-arrow-is-not-changing-direction)
+
+---
+
+### Is the source project free to use anywhere?
+
+Yes, you are free to use the source project of any of my tutorials for any purpose. However, keep in mind there still may be copyright and/or trademark laws that apply to the original material since most of the games I create for my tutorials are not original works by me. I make my tutorials for educational purposes only, so I cannot be responsible for how you decide to use the materials.
 
 ---
 
